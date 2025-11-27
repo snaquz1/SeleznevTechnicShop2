@@ -1,0 +1,32 @@
+CREATE DATABASE seleznev;
+
+use seleznev;
+
+create table technic
+(
+id int,
+Name Nchar(20),
+Brand Nchar(20),
+Price int,
+Quanity int
+);
+
+INSERT INTO technic VALUES
+(1, 'Laptop', 'Lenovo', 1200, 10),
+(2, 'Smartphone', 'Samsung', 900, 20),
+(3, 'Tablet', 'Apple', 700, 15),
+(4, 'Monitor', 'LG', 300, 25),
+(5, 'Keyboard', 'Logitech', 50, 50),
+(6, 'Mouse', 'Logitech', 30, 50),
+(7, 'Printer', 'HP', 200, 10),
+(8, 'Scanner', 'Canon', 150, 5),
+(9, 'Headphones', 'Sony', 100, 30),
+(10, 'Speaker', 'JBL', 80, 20);
+
+update technic
+set Name = 'Computer' where id = 1;
+
+delete from technic where id = 7;
+
+select * from technic;
+

@@ -1,0 +1,15 @@
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\bin\Release\Programs.exe.config
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\bin\Release\Programs.exe
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\bin\Release\Programs.pdb
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs.csproj.AssemblyReference.cache
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\MainWindow.g.cs
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\App.g.cs
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs_MarkupCompile.cache
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs_MarkupCompile.lref
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\MainWindow.baml
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs.g.resources
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs.Properties.Resources.resources
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs.csproj.GenerateResource.cache
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs.csproj.CoreCompileInputs.cache
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs.exe
+C:\Users\student\seleznev\C#\MicrosoftSqlPraktika\obj\Release\Programs.pdb
